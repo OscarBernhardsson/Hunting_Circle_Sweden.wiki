@@ -2,3 +2,9 @@
 
 ## Hacking News
 
+* https://thehackernews.com/
+* https://www.bleepingcomputer.com/
+
+
+
+
